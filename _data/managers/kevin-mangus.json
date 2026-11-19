@@ -10,17 +10,17 @@
   "runner_ups": [],
   "playoff_appearances": 0,
   "career": {
-    "record": "13-10",
-    "win_pct": 56.5,
+    "record": "13-11",
+    "win_pct": 54.2,
     "playoff_record": "0-0",
-    "ppg": "117.46"
+    "ppg": "115.75"
   },
   "seasons": [
     {
       "year": 2026,
-      "record": "7-2",
-      "pf": "1022.38",
-      "ppg": "113.60",
+      "record": "7-3",
+      "pf": "1098.78",
+      "ppg": "109.88",
       "finish": "In progress"
     },
     {
@@ -32,6 +32,15 @@
     }
   ],
   "head_to_head": [
+    {
+      "opponent": "Cayden Martin",
+      "record": "3-1",
+      "win_pct": 75.0,
+      "meetings": 4,
+      "playoff_meetings": 0,
+      "last": "2026 wk 10: 76.40–129.74 L",
+      "current": true
+    },
     {
       "opponent": "Kyle Allen",
       "record": "1-2",
@@ -57,15 +66,6 @@
       "meetings": 3,
       "playoff_meetings": 0,
       "last": "2026 wk 3: 127.58–123.06 W",
-      "current": true
-    },
-    {
-      "opponent": "Cayden Martin",
-      "record": "3-0",
-      "win_pct": 100.0,
-      "meetings": 3,
-      "playoff_meetings": 0,
-      "last": "2026 wk 1: 149.46–105.30 W",
       "current": true
     },
     {
@@ -204,14 +204,14 @@
   },
   "season": {
     "year": 2026,
-    "through_week": 9,
+    "through_week": 10,
     "division": "League Standings",
-    "record": "7-2",
+    "record": "7-3",
     "rank": 1,
     "power_rank": 2,
     "power_change": 0,
-    "playoff_pct": 99.2,
-    "pf": "1022.38",
+    "playoff_pct": 97.5,
+    "pf": "1098.78",
     "weeks": [
       {
         "week": 1,
@@ -302,13 +302,23 @@
         "projected": "117.98",
         "bench": "12.50",
         "bar": 57
+      },
+      {
+        "week": 10,
+        "result": "L",
+        "score": "76.40",
+        "opp": "Cayden Martin",
+        "opp_score": "129.74",
+        "projected": "112.64",
+        "bench": "38.90",
+        "bar": 38
       }
     ],
     "luck": {
-      "all_play_record": "41-40",
-      "expected_wins": 4.56,
-      "luck": 2.44,
-      "points_against_vs_league_avg": -140.18,
+      "all_play_record": "42-48",
+      "expected_wins": 4.67,
+      "luck": 2.33,
+      "points_against_vs_league_avg": -135.15,
       "wins_below_median": 3,
       "losses_above_median": 0
     },
@@ -320,8 +330,8 @@
           {
             "name": "Harrison Butker",
             "pos": "K",
-            "since": "25.00",
-            "started": "25.00"
+            "since": "30.00",
+            "started": "30.00"
           }
         ],
         "dropped": [
@@ -332,7 +342,7 @@
             "now_on": "Free agent"
           }
         ],
-        "net": "25.00"
+        "net": "30.00"
       },
       {
         "week": 5,
@@ -341,19 +351,19 @@
           {
             "name": "Jets D/ST",
             "pos": "D/ST",
-            "since": "21.00",
-            "started": "21.00"
+            "since": "24.00",
+            "started": "24.00"
           }
         ],
         "dropped": [
           {
             "name": "Panthers D/ST",
             "pos": "D/ST",
-            "since": "11.00",
+            "since": "21.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "10.00"
+        "net": "3.00"
       },
       {
         "week": 4,
@@ -376,7 +386,7 @@
           {
             "name": "Panthers D/ST",
             "pos": "D/ST",
-            "since": "13.00",
+            "since": "23.00",
             "started": "2.00"
           }
         ],
@@ -384,11 +394,11 @@
           {
             "name": "Ravens D/ST",
             "pos": "D/ST",
-            "since": "20.00",
-            "now_on": "Don't call me Louis!"
+            "since": "24.00",
+            "now_on": "Free agent"
           }
         ],
-        "net": "-7.00"
+        "net": "-1.00"
       },
       {
         "week": 3,
@@ -397,8 +407,8 @@
           {
             "name": "Jordan Love",
             "pos": "QB",
-            "since": "151.74",
-            "started": "134.78"
+            "since": "162.54",
+            "started": "145.58"
           }
         ],
         "dropped": [
@@ -406,10 +416,10 @@
             "name": "Marvin Harrison Jr.",
             "pos": "WR",
             "since": "33.20",
-            "now_on": "CmartDaDart"
+            "now_on": "Free agent"
           }
         ],
-        "net": "118.54"
+        "net": "129.34"
       }
     ],
     "trades": [],
@@ -419,9 +429,9 @@
         "overall": 7,
         "player": "Jonathan Taylor",
         "pos": "RB",
-        "points": "153.60",
-        "rank": "RB4 → RB9",
-        "value": -5,
+        "points": "165.90",
+        "rank": "RB4 → RB8",
+        "value": -4,
         "kept": true
       },
       {
@@ -429,9 +439,9 @@
         "overall": 14,
         "player": "Drake London",
         "pos": "WR",
-        "points": "121.60",
-        "rank": "WR7 → WR14",
-        "value": -7,
+        "points": "138.50",
+        "rank": "WR7 → WR12",
+        "value": -5,
         "kept": true
       },
       {
@@ -439,9 +449,9 @@
         "overall": 27,
         "player": "Chris Olave",
         "pos": "WR",
-        "points": "141.40",
-        "rank": "WR11 → WR9",
-        "value": 2,
+        "points": "147.40",
+        "rank": "WR11 → WR10",
+        "value": 1,
         "kept": true
       },
       {
@@ -449,9 +459,9 @@
         "overall": 34,
         "player": "Breece Hall",
         "pos": "RB",
-        "points": "54.20",
-        "rank": "RB17 → RB33",
-        "value": -16,
+        "points": "69.00",
+        "rank": "RB17 → RB27",
+        "value": -10,
         "kept": true
       },
       {
@@ -459,9 +469,9 @@
         "overall": 47,
         "player": "Travis Etienne Jr.",
         "pos": "RB",
-        "points": "30.90",
-        "rank": "RB21 → RB42",
-        "value": -21,
+        "points": "37.30",
+        "rank": "RB21 → RB41",
+        "value": -20,
         "kept": true
       },
       {
@@ -469,7 +479,7 @@
         "overall": 54,
         "player": "Sam LaPorta",
         "pos": "TE",
-        "points": "93.10",
+        "points": "95.70",
         "rank": "TE5 → TE7",
         "value": -2,
         "kept": true
@@ -479,9 +489,9 @@
         "overall": 67,
         "player": "Rhamondre Stevenson",
         "pos": "RB",
-        "points": "113.70",
-        "rank": "RB25 → RB17",
-        "value": 8,
+        "points": "115.20",
+        "rank": "RB25 → RB19",
+        "value": 6,
         "kept": true
       },
       {
@@ -489,9 +499,9 @@
         "overall": 74,
         "player": "DK Metcalf",
         "pos": "WR",
-        "points": "77.90",
-        "rank": "WR30 → WR28",
-        "value": 2,
+        "points": "93.30",
+        "rank": "WR30 → WR24",
+        "value": 6,
         "kept": true
       },
       {
@@ -500,8 +510,8 @@
         "player": "Marvin Harrison Jr.",
         "pos": "WR",
         "points": "37.50",
-        "rank": "WR35 → WR47",
-        "value": -12,
+        "rank": "WR35 → WR48",
+        "value": -13,
         "kept": false
       },
       {
@@ -509,7 +519,7 @@
         "overall": 94,
         "player": "Travis Kelce",
         "pos": "TE",
-        "points": "99.30",
+        "points": "104.30",
         "rank": "TE11 → TE6",
         "value": 5,
         "kept": true
@@ -529,9 +539,9 @@
         "overall": 114,
         "player": "Mark Andrews",
         "pos": "TE",
-        "points": "58.70",
-        "rank": "TE13 → TE16",
-        "value": -3,
+        "points": "74.90",
+        "rank": "TE13 → TE15",
+        "value": -2,
         "kept": true
       },
       {
@@ -539,7 +549,7 @@
         "overall": 127,
         "player": "Ravens D/ST",
         "pos": "D/ST",
-        "points": "33.00",
+        "points": "37.00",
         "rank": "D/ST6 → D/ST10",
         "value": -4,
         "kept": false
@@ -559,9 +569,9 @@
         "overall": 147,
         "player": "Blake Corum",
         "pos": "RB",
-        "points": "94.60",
-        "rank": "RB44 → RB19",
-        "value": 25,
+        "points": "115.50",
+        "rank": "RB44 → RB18",
+        "value": 26,
         "kept": true
       },
       {
@@ -575,26 +585,6 @@
         "kept": true
       }
     ],
-    "injuries": [
-      {
-        "name": "Travis Etienne Jr.",
-        "pos": "RB",
-        "status": "Injury Reserve",
-        "missed": 5,
-        "storylines": [
-          "on_ir",
-          "still_out"
-        ]
-      },
-      {
-        "name": "Rhamondre Stevenson",
-        "pos": "RB",
-        "status": "Doubtful",
-        "missed": 0,
-        "storylines": [
-          "newly_injured"
-        ]
-      }
-    ]
+    "injuries": []
   }
 }

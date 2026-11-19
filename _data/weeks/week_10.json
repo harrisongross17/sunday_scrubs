@@ -1,0 +1,1144 @@
+{
+  "week": 10,
+  "year": 2026,
+  "complete": true,
+  "playoff_teams": 6,
+  "standings": [
+    {
+      "rank": 1,
+      "manager": "Kevin Mangus",
+      "team": "Tiger's Wood",
+      "division": "League Standings",
+      "division_leader": true,
+      "record": "7-3",
+      "pf": "1098.78",
+      "pa": "1057.06",
+      "streak": "L1",
+      "form": [
+        "W",
+        "W",
+        "L",
+        "W",
+        "L"
+      ],
+      "in_playoffs": true,
+      "power_rank": 2,
+      "power_change": 0
+    },
+    {
+      "rank": 2,
+      "manager": "Erik Iverson",
+      "team": "Njigbas in Paris",
+      "division": "League Standings",
+      "division_leader": false,
+      "record": "6-4",
+      "pf": "1448.74",
+      "pa": "1302.42",
+      "streak": "L1",
+      "form": [
+        "L",
+        "L",
+        "W",
+        "W",
+        "L"
+      ],
+      "in_playoffs": true,
+      "power_rank": 1,
+      "power_change": 0
+    },
+    {
+      "rank": 3,
+      "manager": "Cayden Martin",
+      "team": "CmartDaDart",
+      "division": "League Standings",
+      "division_leader": false,
+      "record": "6-4",
+      "pf": "1241.36",
+      "pa": "1202.28",
+      "streak": "W2",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "W",
+        "W"
+      ],
+      "in_playoffs": true,
+      "power_rank": 3,
+      "power_change": 3
+    },
+    {
+      "rank": 4,
+      "manager": "John Matheson",
+      "team": "john's Scary Team",
+      "division": "League Standings",
+      "division_leader": false,
+      "record": "6-4",
+      "pf": "1223.28",
+      "pa": "1162.80",
+      "streak": "L1",
+      "form": [
+        "W",
+        "W",
+        "W",
+        "W",
+        "L"
+      ],
+      "in_playoffs": true,
+      "power_rank": 5,
+      "power_change": -1
+    },
+    {
+      "rank": 5,
+      "manager": "Collin Gibbs",
+      "team": "Mayeday",
+      "division": "League Standings",
+      "division_leader": false,
+      "record": "6-4",
+      "pf": "1079.80",
+      "pa": "1113.90",
+      "streak": "L1",
+      "form": [
+        "L",
+        "W",
+        "W",
+        "W",
+        "L"
+      ],
+      "in_playoffs": true,
+      "power_rank": 4,
+      "power_change": -1
+    },
+    {
+      "rank": 6,
+      "manager": "Camilo Gelvez",
+      "team": "GilberTeam",
+      "division": "League Standings",
+      "division_leader": false,
+      "record": "5-5",
+      "pf": "1178.28",
+      "pa": "1148.74",
+      "streak": "W1",
+      "form": [
+        "W",
+        "W",
+        "W",
+        "L",
+        "W"
+      ],
+      "in_playoffs": true,
+      "power_rank": 6,
+      "power_change": -1
+    },
+    {
+      "rank": 7,
+      "manager": "Andy Saliba",
+      "team": "Marino",
+      "division": "League Standings",
+      "division_leader": false,
+      "record": "5-5",
+      "pf": "1115.22",
+      "pa": "1143.46",
+      "streak": "W1",
+      "form": [
+        "L",
+        "W",
+        "W",
+        "L",
+        "W"
+      ],
+      "in_playoffs": false,
+      "power_rank": 7,
+      "power_change": 0
+    },
+    {
+      "rank": 8,
+      "manager": "Luis Barroso",
+      "team": "Don't call me Louis!",
+      "division": "League Standings",
+      "division_leader": false,
+      "record": "4-6",
+      "pf": "1197.44",
+      "pa": "1205.84",
+      "streak": "W1",
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "W"
+      ],
+      "in_playoffs": false,
+      "power_rank": 8,
+      "power_change": 0
+    },
+    {
+      "rank": 9,
+      "manager": "Joseph Calaway",
+      "team": "Sleeper Cells",
+      "division": "League Standings",
+      "division_leader": false,
+      "record": "3-7",
+      "pf": "1162.70",
+      "pa": "1357.38",
+      "streak": "L4",
+      "form": [
+        "W",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "in_playoffs": false,
+      "power_rank": 9,
+      "power_change": 0
+    },
+    {
+      "rank": 10,
+      "manager": "Kyle Allen",
+      "team": "George Droyd",
+      "division": "League Standings",
+      "division_leader": false,
+      "record": "2-8",
+      "pf": "1176.46",
+      "pa": "1228.18",
+      "streak": "W1",
+      "form": [
+        "W",
+        "L",
+        "L",
+        "L",
+        "W"
+      ],
+      "in_playoffs": false,
+      "power_rank": 10,
+      "power_change": 0
+    }
+  ],
+  "matchups": [
+    {
+      "home": {
+        "manager": "Kevin Mangus",
+        "team": "Tiger's Wood",
+        "score": "76.40",
+        "projected": "112.64",
+        "record": "7-3"
+      },
+      "away": {
+        "manager": "Cayden Martin",
+        "team": "CmartDaDart",
+        "score": "129.74",
+        "projected": "131.96",
+        "record": "6-4"
+      },
+      "winner": "away",
+      "margin": "53.34",
+      "tags": []
+    },
+    {
+      "home": {
+        "manager": "John Matheson",
+        "team": "john's Scary Team",
+        "score": "105.92",
+        "projected": "105.99",
+        "record": "6-4"
+      },
+      "away": {
+        "manager": "Andy Saliba",
+        "team": "Marino",
+        "score": "136.16",
+        "projected": "116.69",
+        "record": "5-5"
+      },
+      "winner": "away",
+      "margin": "30.24",
+      "tags": [
+        "Nail-biter"
+      ]
+    },
+    {
+      "home": {
+        "manager": "Joseph Calaway",
+        "team": "Sleeper Cells",
+        "score": "112.54",
+        "projected": "121.86",
+        "record": "3-7"
+      },
+      "away": {
+        "manager": "Camilo Gelvez",
+        "team": "GilberTeam",
+        "score": "156.86",
+        "projected": "118.55",
+        "record": "5-5"
+      },
+      "winner": "away",
+      "margin": "44.32",
+      "tags": []
+    },
+    {
+      "home": {
+        "manager": "Collin Gibbs",
+        "team": "Mayeday",
+        "score": "68.22",
+        "projected": "121.96",
+        "record": "6-4"
+      },
+      "away": {
+        "manager": "Luis Barroso",
+        "team": "Don't call me Louis!",
+        "score": "133.32",
+        "projected": "124.29",
+        "record": "4-6"
+      },
+      "winner": "away",
+      "margin": "65.10",
+      "tags": [
+        "Low score"
+      ]
+    },
+    {
+      "home": {
+        "manager": "Kyle Allen",
+        "team": "George Droyd",
+        "score": "197.98",
+        "projected": "123.35",
+        "record": "2-8"
+      },
+      "away": {
+        "manager": "Erik Iverson",
+        "team": "Njigbas in Paris",
+        "score": "129.96",
+        "projected": "127.08",
+        "record": "6-4"
+      },
+      "winner": "home",
+      "margin": "68.02",
+      "tags": [
+        "High score",
+        "Blowout"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "icon": "🔥",
+      "label": "Top Score",
+      "manager": "Kyle Allen",
+      "stat": "197.98",
+      "unit": "pts",
+      "detail": "vs Njigbas in Paris",
+      "team": "George Droyd"
+    },
+    {
+      "icon": "🪑",
+      "label": "Bench Blunder",
+      "manager": "Kevin Mangus",
+      "stat": "38.90",
+      "unit": "pts left on bench",
+      "detail": "Optimal lineup: 115.30",
+      "team": "Tiger's Wood"
+    },
+    {
+      "icon": "🍀",
+      "label": "Luckiest Win",
+      "manager": "Cayden Martin",
+      "stat": "129.74",
+      "unit": "pts",
+      "detail": "Below the league median (129.85) and still beat Tiger's Wood",
+      "team": "CmartDaDart"
+    },
+    {
+      "icon": "💔",
+      "label": "Toughest Loss",
+      "manager": "Erik Iverson",
+      "stat": "129.96",
+      "unit": "pts",
+      "detail": "Highest losing score — fell to George Droyd",
+      "team": "Njigbas in Paris"
+    },
+    {
+      "icon": "⭐",
+      "label": "Player of the Week",
+      "manager": "Joseph Calaway",
+      "stat": "46.30",
+      "unit": "pts",
+      "detail": "Christian McCaffrey (RB), projected 21.76",
+      "team": "Sleeper Cells"
+    },
+    {
+      "icon": "🏆",
+      "label": "All-time Record",
+      "manager": "Kyle Allen",
+      "stat": "197.98",
+      "unit": "pts",
+      "detail": "Highest score",
+      "team": "George Droyd"
+    },
+    {
+      "icon": "🗑️",
+      "label": "Drop Regret",
+      "manager": "Erik Iverson",
+      "stat": "11.70",
+      "unit": "pts for someone else",
+      "detail": "Dropped KC Concepcion in week 9; he scored this for George Droyd against him",
+      "team": "Njigbas in Paris"
+    }
+  ],
+  "top_by_position": [
+    {
+      "position": "QB",
+      "players": [
+        {
+          "name": "Patrick Mahomes",
+          "position": "QB",
+          "points": "35.42",
+          "manager": "Luis Barroso",
+          "team": "Don't call me Louis!",
+          "started": true
+        },
+        {
+          "name": "Dak Prescott",
+          "position": "QB",
+          "points": "34.42",
+          "manager": "Andy Saliba",
+          "team": "Marino",
+          "started": false
+        },
+        {
+          "name": "Joe Burrow",
+          "position": "QB",
+          "points": "33.16",
+          "manager": "Erik Iverson",
+          "team": "Njigbas in Paris",
+          "started": true
+        }
+      ]
+    },
+    {
+      "position": "RB",
+      "players": [
+        {
+          "name": "Christian McCaffrey",
+          "position": "RB",
+          "points": "46.30",
+          "manager": "Joseph Calaway",
+          "team": "Sleeper Cells",
+          "started": true
+        },
+        {
+          "name": "Jahmyr Gibbs",
+          "position": "RB",
+          "points": "44.20",
+          "manager": "Luis Barroso",
+          "team": "Don't call me Louis!",
+          "started": true
+        },
+        {
+          "name": "Emmett Johnson",
+          "position": "RB",
+          "points": "35.10",
+          "manager": "Cayden Martin",
+          "team": "CmartDaDart",
+          "started": false
+        }
+      ]
+    },
+    {
+      "position": "WR",
+      "players": [
+        {
+          "name": "George Pickens",
+          "position": "WR",
+          "points": "43.50",
+          "manager": "Kyle Allen",
+          "team": "George Droyd",
+          "started": true
+        },
+        {
+          "name": "Ja'Marr Chase",
+          "position": "WR",
+          "points": "34.10",
+          "manager": "Camilo Gelvez",
+          "team": "GilberTeam",
+          "started": true
+        },
+        {
+          "name": "Jaxon Smith-Njigba",
+          "position": "WR",
+          "points": "31.10",
+          "manager": "Erik Iverson",
+          "team": "Njigbas in Paris",
+          "started": true
+        }
+      ]
+    },
+    {
+      "position": "TE",
+      "players": [
+        {
+          "name": "Isaiah Likely",
+          "position": "TE",
+          "points": "27.70",
+          "manager": "John Matheson",
+          "team": "john's Scary Team",
+          "started": true
+        },
+        {
+          "name": "Mark Andrews",
+          "position": "TE",
+          "points": "16.20",
+          "manager": "Kevin Mangus",
+          "team": "Tiger's Wood",
+          "started": false
+        },
+        {
+          "name": "Harold Fannin Jr.",
+          "position": "TE",
+          "points": "16.10",
+          "manager": "Andy Saliba",
+          "team": "Marino",
+          "started": true
+        }
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "kind": "Waiver",
+      "manager": "Erik Iverson",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Bills D/ST",
+          "pos": "D/ST",
+          "nfl": "BUF"
+        },
+        {
+          "dir": "drop",
+          "name": "Lions D/ST",
+          "pos": "D/ST",
+          "nfl": "DET"
+        }
+      ],
+      "date": "Thu 11/19",
+      "team": "Njigbas in Paris"
+    },
+    {
+      "kind": "Waiver",
+      "manager": "Joseph Calaway",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Tank Dell",
+          "pos": "WR",
+          "nfl": "HOU"
+        },
+        {
+          "dir": "drop",
+          "name": "Devaughn Vele",
+          "pos": "WR",
+          "nfl": "NO"
+        }
+      ],
+      "date": "Thu 11/19",
+      "team": "Sleeper Cells"
+    },
+    {
+      "kind": "Free agent",
+      "manager": "Erik Iverson",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Lions D/ST",
+          "pos": "D/ST",
+          "nfl": "DET"
+        },
+        {
+          "dir": "drop",
+          "name": "Packers D/ST",
+          "pos": "D/ST",
+          "nfl": "GB"
+        }
+      ],
+      "date": "Wed 11/18",
+      "team": "Njigbas in Paris"
+    },
+    {
+      "kind": "Free agent",
+      "manager": "Collin Gibbs",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Kenny Gainwell",
+          "pos": "RB",
+          "nfl": "TB"
+        },
+        {
+          "dir": "drop",
+          "name": "DeMario Douglas",
+          "pos": "WR",
+          "nfl": "NE"
+        }
+      ],
+      "date": "Wed 11/18",
+      "team": "Mayeday"
+    },
+    {
+      "kind": "Free agent",
+      "manager": "Joseph Calaway",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Emari Demercado",
+          "pos": "RB",
+          "nfl": "HOU"
+        },
+        {
+          "dir": "drop",
+          "name": "Rachaad White",
+          "pos": "RB",
+          "nfl": "WSH"
+        }
+      ],
+      "date": "Wed 11/18",
+      "team": "Sleeper Cells"
+    },
+    {
+      "kind": "Free agent",
+      "manager": "Joseph Calaway",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Xavier Hutchinson",
+          "pos": "WR",
+          "nfl": "HOU"
+        },
+        {
+          "dir": "drop",
+          "name": "Ted Hurst III",
+          "pos": "WR",
+          "nfl": "TB"
+        }
+      ],
+      "date": "Wed 11/18",
+      "team": "Sleeper Cells"
+    },
+    {
+      "kind": "Free agent",
+      "manager": "Luis Barroso",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Bengals D/ST",
+          "pos": "D/ST",
+          "nfl": "CIN"
+        },
+        {
+          "dir": "drop",
+          "name": "Ravens D/ST",
+          "pos": "D/ST",
+          "nfl": "BAL"
+        }
+      ],
+      "date": "Wed 11/18",
+      "team": "Don't call me Louis!"
+    },
+    {
+      "kind": "Free agent",
+      "manager": "John Matheson",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Cam Ward",
+          "pos": "QB",
+          "nfl": "TEN"
+        },
+        {
+          "dir": "drop",
+          "name": "Kyle Pitts Sr.",
+          "pos": "TE",
+          "nfl": "ATL"
+        }
+      ],
+      "date": "Wed 11/18",
+      "team": "john's Scary Team"
+    },
+    {
+      "kind": "Free agent",
+      "manager": "John Matheson",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Bears D/ST",
+          "pos": "D/ST",
+          "nfl": "CHI"
+        },
+        {
+          "dir": "drop",
+          "name": "Xavier Worthy",
+          "pos": "WR",
+          "nfl": "KC"
+        }
+      ],
+      "date": "Wed 11/18",
+      "team": "john's Scary Team"
+    },
+    {
+      "kind": "Waiver",
+      "manager": "Collin Gibbs",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Chase McLaughlin",
+          "pos": "K",
+          "nfl": "TB"
+        },
+        {
+          "dir": "drop",
+          "name": "Dominic Zvada",
+          "pos": "K",
+          "nfl": "NYG"
+        }
+      ],
+      "date": "Wed 11/18",
+      "team": "Mayeday"
+    },
+    {
+      "kind": "Waiver",
+      "manager": "Luis Barroso",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Pat Bryant",
+          "pos": "WR",
+          "nfl": "DEN"
+        },
+        {
+          "dir": "drop",
+          "name": "Antonio Williams",
+          "pos": "WR",
+          "nfl": "WSH"
+        }
+      ],
+      "date": "Wed 11/18",
+      "team": "Don't call me Louis!"
+    },
+    {
+      "kind": "Waiver",
+      "manager": "Collin Gibbs",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Kyle Monangai",
+          "pos": "RB",
+          "nfl": "CHI"
+        },
+        {
+          "dir": "drop",
+          "name": "Tank Dell",
+          "pos": "WR",
+          "nfl": "HOU"
+        }
+      ],
+      "date": "Wed 11/18",
+      "team": "Mayeday"
+    },
+    {
+      "kind": "Waiver",
+      "manager": "Luis Barroso",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Cameron Dicker",
+          "pos": "K",
+          "nfl": "LAC"
+        },
+        {
+          "dir": "drop",
+          "name": "Germie Bernard",
+          "pos": "WR",
+          "nfl": "PIT"
+        }
+      ],
+      "date": "Wed 11/18",
+      "team": "Don't call me Louis!"
+    },
+    {
+      "kind": "Waiver",
+      "manager": "John Matheson",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Jordyn Tyson",
+          "pos": "WR",
+          "nfl": "NO"
+        },
+        {
+          "dir": "drop",
+          "name": "Wan'Dale Robinson",
+          "pos": "WR",
+          "nfl": "TEN"
+        }
+      ],
+      "date": "Wed 11/18",
+      "team": "john's Scary Team"
+    },
+    {
+      "kind": "Waiver",
+      "manager": "Collin Gibbs",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Bo Nix",
+          "pos": "QB",
+          "nfl": "DEN"
+        },
+        {
+          "dir": "drop",
+          "name": "Tyler Shough",
+          "pos": "QB",
+          "nfl": "NO"
+        }
+      ],
+      "date": "Wed 11/18",
+      "team": "Mayeday"
+    },
+    {
+      "kind": "Waiver",
+      "manager": "Andy Saliba",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "David Montgomery",
+          "pos": "RB",
+          "nfl": "HOU"
+        },
+        {
+          "dir": "drop",
+          "name": "Jordan Addison",
+          "pos": "WR",
+          "nfl": "MIN"
+        }
+      ],
+      "date": "Wed 11/18",
+      "team": "Marino"
+    },
+    {
+      "kind": "Waiver",
+      "manager": "Luis Barroso",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Chig Okonkwo",
+          "pos": "TE",
+          "nfl": "WSH"
+        },
+        {
+          "dir": "drop",
+          "name": "Darren Waller",
+          "pos": "TE",
+          "nfl": "CAR"
+        }
+      ],
+      "date": "Wed 11/18",
+      "team": "Don't call me Louis!"
+    },
+    {
+      "kind": "Waiver",
+      "manager": "Kyle Allen",
+      "lines": [
+        {
+          "dir": "add",
+          "name": "Chiefs D/ST",
+          "pos": "D/ST",
+          "nfl": "KC"
+        },
+        {
+          "dir": "drop",
+          "name": "Bills D/ST",
+          "pos": "D/ST",
+          "nfl": "BUF"
+        }
+      ],
+      "date": "Wed 11/18",
+      "team": "George Droyd"
+    }
+  ],
+  "season_stats": {
+    "through_week": 10,
+    "leaders": [
+      {
+        "icon": "🔥",
+        "label": "Most Points",
+        "manager": "Erik Iverson",
+        "stat": "1448.74",
+        "detail": "144.87 per game",
+        "team": "Njigbas in Paris"
+      },
+      {
+        "icon": "🧱",
+        "label": "Toughest Schedule",
+        "manager": "Joseph Calaway",
+        "stat": "1357.38",
+        "detail": "most points scored against",
+        "team": "Sleeper Cells"
+      },
+      {
+        "icon": "🔄",
+        "label": "Most Waiver Moves",
+        "manager": "Luis Barroso",
+        "stat": "41",
+        "detail": "adds this season",
+        "team": "Don't call me Louis!"
+      },
+      {
+        "icon": "🎯",
+        "label": "Best Lineup Setter",
+        "manager": "Kyle Allen",
+        "stat": "90.4%",
+        "detail": "of possible points started",
+        "team": "George Droyd"
+      },
+      {
+        "icon": "🪑",
+        "label": "Most Left on Bench",
+        "manager": "Camilo Gelvez",
+        "stat": "269.46",
+        "detail": "points on the bench",
+        "team": "GilberTeam"
+      },
+      {
+        "icon": "🍀",
+        "label": "Luckiest Record",
+        "manager": "Kevin Mangus",
+        "stat": "+2.33",
+        "detail": "wins above expected · all-play 42-48",
+        "team": "Tiger's Wood"
+      }
+    ],
+    "table": [
+      {
+        "manager": "Erik Iverson",
+        "pf": "1448.74",
+        "pa": "1302.42",
+        "avg": "144.87",
+        "high": "179.18",
+        "low": "101.02",
+        "moves": 18,
+        "trades": 0,
+        "bench": "170.74",
+        "efficiency": 89.5,
+        "all_play": "68-22",
+        "luck": -1.56,
+        "team": "Njigbas in Paris"
+      },
+      {
+        "manager": "Cayden Martin",
+        "pf": "1241.36",
+        "pa": "1202.28",
+        "avg": "124.14",
+        "high": "160.50",
+        "low": "78.22",
+        "moves": 16,
+        "trades": 0,
+        "bench": "175.44",
+        "efficiency": 87.6,
+        "all_play": "49-40-1",
+        "luck": 0.5,
+        "team": "CmartDaDart"
+      },
+      {
+        "manager": "John Matheson",
+        "pf": "1223.28",
+        "pa": "1162.80",
+        "avg": "122.33",
+        "high": "194.82",
+        "low": "65.10",
+        "moves": 25,
+        "trades": 0,
+        "bench": "166.30",
+        "efficiency": 88.0,
+        "all_play": "56-34",
+        "luck": -0.22,
+        "team": "john's Scary Team"
+      },
+      {
+        "manager": "Luis Barroso",
+        "pf": "1197.44",
+        "pa": "1205.84",
+        "avg": "119.74",
+        "high": "176.58",
+        "low": "71.40",
+        "moves": 41,
+        "trades": 0,
+        "bench": "214.94",
+        "efficiency": 84.8,
+        "all_play": "44-46",
+        "luck": -0.89,
+        "team": "Don't call me Louis!"
+      },
+      {
+        "manager": "Camilo Gelvez",
+        "pf": "1178.28",
+        "pa": "1148.74",
+        "avg": "117.83",
+        "high": "156.86",
+        "low": "89.32",
+        "moves": 19,
+        "trades": 0,
+        "bench": "269.46",
+        "efficiency": 81.4,
+        "all_play": "45-45",
+        "luck": 0.0,
+        "team": "GilberTeam"
+      },
+      {
+        "manager": "Kyle Allen",
+        "pf": "1176.46",
+        "pa": "1228.18",
+        "avg": "117.65",
+        "high": "197.98",
+        "low": "90.76",
+        "moves": 9,
+        "trades": 0,
+        "bench": "124.70",
+        "efficiency": 90.4,
+        "all_play": "35-54-1",
+        "luck": -1.94,
+        "team": "George Droyd"
+      },
+      {
+        "manager": "Joseph Calaway",
+        "pf": "1162.70",
+        "pa": "1357.38",
+        "avg": "116.27",
+        "high": "137.72",
+        "low": "92.48",
+        "moves": 22,
+        "trades": 0,
+        "bench": "209.58",
+        "efficiency": 84.7,
+        "all_play": "39-51",
+        "luck": -1.33,
+        "team": "Sleeper Cells"
+      },
+      {
+        "manager": "Andy Saliba",
+        "pf": "1115.22",
+        "pa": "1143.46",
+        "avg": "111.52",
+        "high": "157.58",
+        "low": "73.86",
+        "moves": 24,
+        "trades": 0,
+        "bench": "238.00",
+        "efficiency": 82.4,
+        "all_play": "36-54",
+        "luck": 1.0,
+        "team": "Marino"
+      },
+      {
+        "manager": "Kevin Mangus",
+        "pf": "1098.78",
+        "pa": "1057.06",
+        "avg": "109.88",
+        "high": "149.46",
+        "low": "67.22",
+        "moves": 5,
+        "trades": 0,
+        "bench": "159.60",
+        "efficiency": 87.3,
+        "all_play": "42-48",
+        "luck": 2.33,
+        "team": "Tiger's Wood"
+      },
+      {
+        "manager": "Collin Gibbs",
+        "pf": "1079.80",
+        "pa": "1113.90",
+        "avg": "107.98",
+        "high": "127.34",
+        "low": "68.22",
+        "moves": 19,
+        "trades": 0,
+        "bench": "193.32",
+        "efficiency": 84.8,
+        "all_play": "35-55",
+        "luck": 2.11,
+        "team": "Mayeday"
+      }
+    ]
+  },
+  "next_week": [
+    {
+      "home": {
+        "manager": "John Matheson",
+        "team": "john's Scary Team",
+        "record": "6-4"
+      },
+      "away": {
+        "manager": "Kevin Mangus",
+        "team": "Tiger's Wood",
+        "record": "7-3"
+      },
+      "series": "Tiger's Wood leads 1-0",
+      "meetings": 1
+    },
+    {
+      "home": {
+        "manager": "Cayden Martin",
+        "team": "CmartDaDart",
+        "record": "6-4"
+      },
+      "away": {
+        "manager": "Joseph Calaway",
+        "team": "Sleeper Cells",
+        "record": "3-7"
+      },
+      "series": "Sleeper Cells leads 2-1",
+      "meetings": 3
+    },
+    {
+      "home": {
+        "manager": "Andy Saliba",
+        "team": "Marino",
+        "record": "5-5"
+      },
+      "away": {
+        "manager": "Collin Gibbs",
+        "team": "Mayeday",
+        "record": "6-4"
+      },
+      "series": "Mayeday leads 2-0",
+      "meetings": 2
+    },
+    {
+      "home": {
+        "manager": "Camilo Gelvez",
+        "team": "GilberTeam",
+        "record": "5-5"
+      },
+      "away": {
+        "manager": "Kyle Allen",
+        "team": "George Droyd",
+        "record": "2-8"
+      },
+      "series": "GilberTeam leads 3-0",
+      "meetings": 3
+    },
+    {
+      "home": {
+        "manager": "Luis Barroso",
+        "team": "Don't call me Louis!",
+        "record": "4-6"
+      },
+      "away": {
+        "manager": "Erik Iverson",
+        "team": "Njigbas in Paris",
+        "record": "6-4"
+      },
+      "series": "Njigbas in Paris leads 1-0",
+      "meetings": 1
+    }
+  ]
+}

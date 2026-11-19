@@ -12,17 +12,17 @@
   ],
   "playoff_appearances": 1,
   "career": {
-    "record": "12-11",
-    "win_pct": 52.2,
+    "record": "13-11",
+    "win_pct": 54.2,
     "playoff_record": "1-1",
-    "ppg": "117.18"
+    "ppg": "120.55"
   },
   "seasons": [
     {
       "year": 2026,
-      "record": "1-8",
-      "pf": "978.48",
-      "ppg": "108.72",
+      "record": "2-8",
+      "pf": "1176.46",
+      "ppg": "117.65",
       "finish": "In progress"
     },
     {
@@ -99,11 +99,11 @@
     },
     {
       "opponent": "Erik Iverson",
-      "record": "0-1",
-      "win_pct": 0.0,
-      "meetings": 1,
+      "record": "1-1",
+      "win_pct": 50.0,
+      "meetings": 2,
       "playoff_meetings": 0,
-      "last": "2026 wk 1: 122.70–129.86 L",
+      "last": "2026 wk 10: 197.98–129.96 W",
       "current": true
     },
     {
@@ -154,11 +154,11 @@
   ],
   "records": {
     "best_score": {
-      "year": 2025,
-      "week": 14,
-      "score": "163.08",
-      "opp_score": "72.86",
-      "opp": "Ryan Bormann",
+      "year": 2026,
+      "week": 10,
+      "score": "197.98",
+      "opp_score": "129.96",
+      "opp": "Erik Iverson",
       "result": "W"
     },
     "worst_score": {
@@ -206,14 +206,14 @@
   },
   "season": {
     "year": 2026,
-    "through_week": 9,
+    "through_week": 10,
     "division": "League Standings",
-    "record": "1-8",
+    "record": "2-8",
     "rank": 10,
     "power_rank": 10,
     "power_change": 0,
-    "playoff_pct": 0.8,
-    "pf": "978.48",
+    "playoff_pct": 0.9,
+    "pf": "1176.46",
     "weeks": [
       {
         "week": 1,
@@ -304,17 +304,104 @@
         "projected": "126.28",
         "bench": "3.10",
         "bar": 51
+      },
+      {
+        "week": 10,
+        "result": "W",
+        "score": "197.98",
+        "opp": "Erik Iverson",
+        "opp_score": "129.96",
+        "projected": "123.35",
+        "bench": "15.50",
+        "bar": 99
       }
     ],
     "luck": {
-      "all_play_record": "26-54-1",
-      "expected_wins": 2.94,
+      "all_play_record": "35-54-1",
+      "expected_wins": 3.94,
       "luck": -1.94,
-      "points_against_vs_league_avg": 30.72,
+      "points_against_vs_league_avg": 35.97,
       "wins_below_median": 0,
       "losses_above_median": 1
     },
     "moves": [
+      {
+        "week": 11,
+        "date": "11/18",
+        "added": [
+          {
+            "name": "Chiefs D/ST",
+            "pos": "D/ST",
+            "since": "0.00",
+            "started": "0.00"
+          }
+        ],
+        "dropped": [
+          {
+            "name": "Bills D/ST",
+            "pos": "D/ST",
+            "since": "0.00",
+            "now_on": "Njigbas in Paris"
+          }
+        ],
+        "net": "0.00"
+      },
+      {
+        "week": 10,
+        "date": "11/15",
+        "added": [
+          {
+            "name": "Tyler Higbee",
+            "pos": "TE",
+            "since": "10.70",
+            "started": "10.70"
+          }
+        ],
+        "dropped": [],
+        "net": null
+      },
+      {
+        "week": 10,
+        "date": "11/13",
+        "added": [],
+        "dropped": [
+          {
+            "name": "Eddy Pineiro",
+            "pos": "K",
+            "since": "8.00",
+            "now_on": "Free agent"
+          }
+        ],
+        "net": null
+      },
+      {
+        "week": 10,
+        "date": "11/13",
+        "added": [
+          {
+            "name": "Bills D/ST",
+            "pos": "D/ST",
+            "since": "10.00",
+            "started": "10.00"
+          }
+        ],
+        "dropped": [],
+        "net": null
+      },
+      {
+        "week": 10,
+        "date": "11/13",
+        "added": [],
+        "dropped": [
+          {
+            "name": "Kyler Murray",
+            "pos": "QB",
+            "since": "0.00",
+            "now_on": "Free agent"
+          }
+        ],
+        "net": null
+      },
       {
         "week": 9,
         "date": "11/8",
@@ -322,7 +409,7 @@
           {
             "name": "Aaron Jones Sr.",
             "pos": "RB",
-            "since": "3.10",
+            "since": "15.60",
             "started": "0.00"
           }
         ],
@@ -330,11 +417,11 @@
           {
             "name": "Wan'Dale Robinson",
             "pos": "WR",
-            "since": "0.00",
+            "since": "4.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "3.10"
+        "net": "11.60"
       },
       {
         "week": 9,
@@ -343,19 +430,19 @@
           {
             "name": "KC Concepcion",
             "pos": "WR",
-            "since": "18.80",
-            "started": "18.80"
+            "since": "30.50",
+            "started": "30.50"
           }
         ],
         "dropped": [
           {
             "name": "Josh Downs",
             "pos": "WR",
-            "since": "5.40",
-            "now_on": "Free agent"
+            "since": "20.70",
+            "now_on": "Marino"
           }
         ],
-        "net": "13.40"
+        "net": "9.80"
       },
       {
         "week": 9,
@@ -364,19 +451,19 @@
           {
             "name": "Tyler Bass",
             "pos": "K",
-            "since": "13.00",
-            "started": "13.00"
+            "since": "20.00",
+            "started": "20.00"
           }
         ],
         "dropped": [
           {
             "name": "Ryan Fitzgerald",
             "pos": "K",
-            "since": "2.00",
+            "since": "13.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "11.00"
+        "net": "7.00"
       },
       {
         "week": 7,
@@ -385,7 +472,7 @@
           {
             "name": "Ryan Fitzgerald",
             "pos": "K",
-            "since": "12.00",
+            "since": "23.00",
             "started": "10.00"
           }
         ],
@@ -407,11 +494,11 @@
           {
             "name": "Chargers D/ST",
             "pos": "D/ST",
-            "since": "6.00",
+            "since": "12.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "29.00"
+        "net": "23.00"
       },
       {
         "week": 1,
@@ -420,7 +507,7 @@
           {
             "name": "Chargers D/ST",
             "pos": "D/ST",
-            "since": "29.00",
+            "since": "35.00",
             "started": "23.00"
           }
         ],
@@ -428,11 +515,11 @@
           {
             "name": "Browns D/ST",
             "pos": "D/ST",
-            "since": "52.00",
+            "since": "57.00",
             "now_on": "Sleeper Cells"
           }
         ],
-        "net": "-23.00"
+        "net": "-22.00"
       }
     ],
     "trades": [],
@@ -442,9 +529,9 @@
         "overall": 8,
         "player": "Amon-Ra St. Brown",
         "pos": "WR",
-        "points": "157.60",
-        "rank": "WR4 → WR8",
-        "value": -4,
+        "points": "183.40",
+        "rank": "WR4 → WR5",
+        "value": -1,
         "kept": true
       },
       {
@@ -452,9 +539,9 @@
         "overall": 13,
         "player": "Chase Brown",
         "pos": "RB",
-        "points": "101.40",
-        "rank": "RB7 → RB18",
-        "value": -11,
+        "points": "129.70",
+        "rank": "RB7 → RB17",
+        "value": -10,
         "kept": true
       },
       {
@@ -462,9 +549,9 @@
         "overall": 28,
         "player": "Cam Skattebo",
         "pos": "RB",
-        "points": "70.40",
-        "rank": "RB14 → RB24",
-        "value": -10,
+        "points": "97.60",
+        "rank": "RB14 → RB21",
+        "value": -7,
         "kept": true
       },
       {
@@ -472,9 +559,9 @@
         "overall": 33,
         "player": "George Pickens",
         "pos": "WR",
-        "points": "104.30",
-        "rank": "WR12 → WR19",
-        "value": -7,
+        "points": "147.80",
+        "rank": "WR12 → WR9",
+        "value": 3,
         "kept": true
       },
       {
@@ -493,8 +580,8 @@
         "player": "Colston Loveland",
         "pos": "TE",
         "points": "83.30",
-        "rank": "TE4 → TE12",
-        "value": -8,
+        "rank": "TE4 → TE13",
+        "value": -9,
         "kept": true
       },
       {
@@ -502,9 +589,9 @@
         "overall": 68,
         "player": "Rico Dowdle",
         "pos": "RB",
-        "points": "44.60",
-        "rank": "RB26 → RB38",
-        "value": -12,
+        "points": "50.00",
+        "rank": "RB26 → RB36",
+        "value": -10,
         "kept": true
       },
       {
@@ -513,8 +600,8 @@
         "player": "Mike Evans",
         "pos": "WR",
         "points": "89.00",
-        "rank": "WR29 → WR24",
-        "value": 5,
+        "rank": "WR29 → WR26",
+        "value": 3,
         "kept": true
       },
       {
@@ -532,9 +619,9 @@
         "overall": 93,
         "player": "Trevor Lawrence",
         "pos": "QB",
-        "points": "147.18",
-        "rank": "QB9 → QB7",
-        "value": 2,
+        "points": "173.96",
+        "rank": "QB9 → QB8",
+        "value": 1,
         "kept": true
       },
       {
@@ -542,9 +629,9 @@
         "overall": 108,
         "player": "Wan'Dale Robinson",
         "pos": "WR",
-        "points": "77.30",
-        "rank": "WR43 → WR30",
-        "value": 13,
+        "points": "81.30",
+        "rank": "WR43 → WR32",
+        "value": 11,
         "kept": false
       },
       {
@@ -552,9 +639,9 @@
         "overall": 113,
         "player": "Josh Downs",
         "pos": "WR",
-        "points": "75.10",
-        "rank": "WR45 → WR33",
-        "value": 12,
+        "points": "90.40",
+        "rank": "WR45 → WR25",
+        "value": 20,
         "kept": false
       },
       {
@@ -565,16 +652,16 @@
         "points": "73.58",
         "rank": "QB17 → QB17",
         "value": 0,
-        "kept": true
+        "kept": false
       },
       {
         "round": 14,
         "overall": 133,
         "player": "Chuba Hubbard",
         "pos": "RB",
-        "points": "146.60",
-        "rank": "RB40 → RB11",
-        "value": 29,
+        "points": "180.80",
+        "rank": "RB40 → RB5",
+        "value": 35,
         "kept": true
       },
       {
@@ -582,7 +669,7 @@
         "overall": 148,
         "player": "Browns D/ST",
         "pos": "D/ST",
-        "points": "52.00",
+        "points": "57.00",
         "rank": "D/ST10 → D/ST5",
         "value": 5,
         "kept": false
@@ -592,10 +679,10 @@
         "overall": 153,
         "player": "Eddy Pineiro",
         "pos": "K",
-        "points": "49.00",
+        "points": "57.00",
         "rank": "K9 → K10",
         "value": -1,
-        "kept": true
+        "kept": false
       }
     ],
     "injuries": [
@@ -603,64 +690,29 @@
         "name": "Alec Pierce",
         "pos": "WR",
         "status": "Injury Reserve",
-        "missed": 7,
+        "missed": 8,
         "storylines": [
           "on_ir",
           "still_out"
         ]
       },
       {
-        "name": "Ladd McConkey",
+        "name": "Mike Evans",
         "pos": "WR",
         "status": "Questionable",
-        "missed": 1,
+        "missed": 3,
         "storylines": [
-          "returning",
-          "newly_injured"
+          "returning"
         ]
       },
       {
-        "name": "Mike Evans",
+        "name": "Ladd McConkey",
         "pos": "WR",
         "status": "Questionable",
         "missed": 2,
         "storylines": [
           "returning"
         ]
-      },
-      {
-        "name": "Cam Skattebo",
-        "pos": "RB",
-        "status": "Out",
-        "missed": 1,
-        "storylines": [
-          "still_out"
-        ]
-      },
-      {
-        "name": "George Pickens",
-        "pos": "WR",
-        "status": "Questionable",
-        "missed": 1,
-        "storylines": [
-          "returning"
-        ]
-      },
-      {
-        "name": "Kyler Murray",
-        "pos": "QB",
-        "status": "Doubtful",
-        "missed": 1,
-        "storylines": [
-          "still_out"
-        ]
-      },
-      {
-        "name": "Amon-Ra St. Brown",
-        "pos": "WR",
-        "status": "Questionable",
-        "missed": 0,
-        "storylines": []
       }
     ]
   }

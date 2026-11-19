@@ -10,17 +10,17 @@
   "runner_ups": [],
   "playoff_appearances": 0,
   "career": {
-    "record": "8-15",
-    "win_pct": 34.8,
+    "record": "9-15",
+    "win_pct": 37.5,
     "playoff_record": "0-0",
-    "ppg": "120.15"
+    "ppg": "120.55"
   },
   "seasons": [
     {
       "year": 2026,
-      "record": "5-4",
-      "pf": "1111.62",
-      "ppg": "123.51",
+      "record": "6-4",
+      "pf": "1241.36",
+      "ppg": "124.14",
       "finish": "In progress"
     },
     {
@@ -33,21 +33,21 @@
   ],
   "head_to_head": [
     {
+      "opponent": "Kevin Mangus",
+      "record": "1-3",
+      "win_pct": 25.0,
+      "meetings": 4,
+      "playoff_meetings": 0,
+      "last": "2026 wk 10: 129.74–76.40 W",
+      "current": true
+    },
+    {
       "opponent": "Joseph Calaway",
       "record": "1-2",
       "win_pct": 33.3,
       "meetings": 3,
       "playoff_meetings": 0,
       "last": "2026 wk 2: 160.50–133.82 W",
-      "current": true
-    },
-    {
-      "opponent": "Kevin Mangus",
-      "record": "0-3",
-      "win_pct": 0.0,
-      "meetings": 3,
-      "playoff_meetings": 0,
-      "last": "2026 wk 1: 105.30–149.46 L",
       "current": true
     },
     {
@@ -204,14 +204,14 @@
   },
   "season": {
     "year": 2026,
-    "through_week": 9,
+    "through_week": 10,
     "division": "League Standings",
-    "record": "5-4",
-    "rank": 5,
-    "power_rank": 6,
-    "power_change": 0,
-    "playoff_pct": 78.6,
-    "pf": "1111.62",
+    "record": "6-4",
+    "rank": 3,
+    "power_rank": 3,
+    "power_change": 3,
+    "playoff_pct": 85.3,
+    "pf": "1241.36",
     "weeks": [
       {
         "week": 1,
@@ -302,17 +302,48 @@
         "projected": "123.43",
         "bench": "9.10",
         "bar": 67
+      },
+      {
+        "week": 10,
+        "result": "W",
+        "score": "129.74",
+        "opp": "Kevin Mangus",
+        "opp_score": "76.40",
+        "projected": "131.96",
+        "bench": "28.60",
+        "bar": 65
       }
     ],
     "luck": {
-      "all_play_record": "45-35-1",
-      "expected_wins": 5.06,
-      "luck": -0.06,
-      "points_against_vs_league_avg": 58.38,
-      "wins_below_median": 0,
+      "all_play_record": "49-40-1",
+      "expected_wins": 5.5,
+      "luck": 0.5,
+      "points_against_vs_league_avg": 10.07,
+      "wins_below_median": 1,
       "losses_above_median": 1
     },
     "moves": [
+      {
+        "week": 10,
+        "date": "11/13",
+        "added": [
+          {
+            "name": "Emmett Johnson",
+            "pos": "RB",
+            "since": "35.10",
+            "started": "0.00"
+          }
+        ],
+        "dropped": [
+          {
+            "name": "Marvin Harrison Jr.",
+            "pos": "WR",
+            "since": "0.00",
+            "now_on": "Free agent"
+          }
+        ],
+        "net": "35.10"
+      },
       {
         "week": 10,
         "date": "11/12",
@@ -320,19 +351,19 @@
           {
             "name": "Jaguars D/ST",
             "pos": "D/ST",
-            "since": "0.00",
-            "started": "0.00"
+            "since": "3.00",
+            "started": "3.00"
           }
         ],
         "dropped": [
           {
             "name": "Patriots D/ST",
             "pos": "D/ST",
-            "since": "0.00",
+            "since": "-2.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "0.00"
+        "net": "5.00"
       },
       {
         "week": 9,
@@ -341,7 +372,7 @@
           {
             "name": "Adonai Mitchell",
             "pos": "WR",
-            "since": "0.00",
+            "since": "8.90",
             "started": "0.00"
           }
         ],
@@ -350,10 +381,10 @@
             "name": "David Montgomery",
             "pos": "RB",
             "since": "0.00",
-            "now_on": "Free agent"
+            "now_on": "Marino"
           }
         ],
-        "net": "0.00"
+        "net": "8.90"
       },
       {
         "week": 7,
@@ -370,11 +401,11 @@
           {
             "name": "Juwan Johnson",
             "pos": "TE",
-            "since": "13.10",
+            "since": "17.90",
             "now_on": "Free agent"
           }
         ],
-        "net": "-1.50"
+        "net": "-6.30"
       },
       {
         "week": 7,
@@ -383,7 +414,7 @@
           {
             "name": "Tyler Allgeier",
             "pos": "RB",
-            "since": "50.60",
+            "since": "52.00",
             "started": "14.50"
           }
         ],
@@ -395,7 +426,7 @@
             "now_on": "Free agent"
           }
         ],
-        "net": "38.80"
+        "net": "40.20"
       },
       {
         "week": 7,
@@ -523,7 +554,7 @@
           {
             "name": "Juwan Johnson",
             "pos": "TE",
-            "since": "13.10",
+            "since": "17.90",
             "started": "0.00"
           }
         ],
@@ -537,19 +568,19 @@
           {
             "name": "C.J. Stroud",
             "pos": "QB",
-            "since": "95.80",
-            "started": "72.82"
+            "since": "116.24",
+            "started": "93.26"
           }
         ],
         "dropped": [
           {
             "name": "Deshaun Watson",
             "pos": "QB",
-            "since": "51.04",
+            "since": "72.42",
             "now_on": "Free agent"
           }
         ],
-        "net": "44.76"
+        "net": "43.82"
       },
       {
         "week": 5,
@@ -579,7 +610,7 @@
           {
             "name": "Deshaun Watson",
             "pos": "QB",
-            "since": "51.04",
+            "since": "72.42",
             "started": "0.00"
           }
         ],
@@ -607,19 +638,19 @@
           {
             "name": "Evan McPherson",
             "pos": "K",
-            "since": "46.00",
-            "started": "46.00"
+            "since": "53.00",
+            "started": "53.00"
           }
         ],
         "dropped": [
           {
             "name": "Jake Bates",
             "pos": "K",
-            "since": "65.00",
+            "since": "70.00",
             "now_on": "john's Scary Team"
           }
         ],
-        "net": "-19.00"
+        "net": "-17.00"
       },
       {
         "week": 3,
@@ -628,7 +659,7 @@
           {
             "name": "Bryce Young",
             "pos": "QB",
-            "since": "91.06",
+            "since": "99.16",
             "started": "65.30"
           }
         ],
@@ -636,11 +667,11 @@
           {
             "name": "Travis Hunter",
             "pos": "WR",
-            "since": "17.20",
+            "since": "21.10",
             "now_on": "Free agent"
           }
         ],
-        "net": "73.86"
+        "net": "78.06"
       }
     ],
     "trades": [],
@@ -650,7 +681,7 @@
         "overall": 10,
         "player": "CeeDee Lamb",
         "pos": "WR",
-        "points": "201.80",
+        "points": "222.00",
         "rank": "WR5 → WR2",
         "value": 3,
         "kept": true
@@ -660,9 +691,9 @@
         "overall": 11,
         "player": "James Cook III",
         "pos": "RB",
-        "points": "148.40",
-        "rank": "RB6 → RB10",
-        "value": -4,
+        "points": "170.10",
+        "rank": "RB6 → RB6",
+        "value": 0,
         "kept": true
       },
       {
@@ -670,9 +701,9 @@
         "overall": 30,
         "player": "Tyler Warren",
         "pos": "TE",
-        "points": "84.10",
-        "rank": "TE3 → TE11",
-        "value": -8,
+        "points": "86.50",
+        "rank": "TE3 → TE10",
+        "value": -7,
         "kept": true
       },
       {
@@ -690,9 +721,9 @@
         "overall": 50,
         "player": "Tetairoa McMillan",
         "pos": "WR",
-        "points": "124.50",
-        "rank": "WR21 → WR13",
-        "value": 8,
+        "points": "131.00",
+        "rank": "WR21 → WR16",
+        "value": 5,
         "kept": true
       },
       {
@@ -701,8 +732,8 @@
         "player": "Davante Adams",
         "pos": "WR",
         "points": "102.00",
-        "rank": "WR22 → WR20",
-        "value": 2,
+        "rank": "WR22 → WR23",
+        "value": -1,
         "kept": true
       },
       {
@@ -720,7 +751,7 @@
         "overall": 71,
         "player": "Bhayshul Tuten",
         "pos": "RB",
-        "points": "127.20",
+        "points": "147.50",
         "rank": "RB28 → RB15",
         "value": 13,
         "kept": true
@@ -740,9 +771,9 @@
         "overall": 91,
         "player": "Parker Washington",
         "pos": "WR",
-        "points": "109.60",
-        "rank": "WR38 → WR17",
-        "value": 21,
+        "points": "137.80",
+        "rank": "WR38 → WR13",
+        "value": 25,
         "kept": true
       },
       {
@@ -761,8 +792,8 @@
         "player": "Dallas Goedert",
         "pos": "TE",
         "points": "74.00",
-        "rank": "TE12 → TE14",
-        "value": -2,
+        "rank": "TE12 → TE16",
+        "value": -4,
         "kept": true
       },
       {
@@ -770,9 +801,9 @@
         "overall": 130,
         "player": "Travis Hunter",
         "pos": "WR",
-        "points": "19.30",
-        "rank": "WR50 → WR49",
-        "value": 1,
+        "points": "23.20",
+        "rank": "WR50 → WR50",
+        "value": 0,
         "kept": false
       },
       {
@@ -780,9 +811,9 @@
         "overall": 131,
         "player": "Khalil Shakir",
         "pos": "WR",
-        "points": "76.20",
-        "rank": "WR51 → WR31",
-        "value": 20,
+        "points": "83.70",
+        "rank": "WR51 → WR29",
+        "value": 22,
         "kept": true
       },
       {
@@ -790,9 +821,9 @@
         "overall": 150,
         "player": "Patriots D/ST",
         "pos": "D/ST",
-        "points": "46.00",
-        "rank": "D/ST11 → D/ST7",
-        "value": 4,
+        "points": "44.00",
+        "rank": "D/ST11 → D/ST9",
+        "value": 2,
         "kept": false
       },
       {
@@ -800,7 +831,7 @@
         "overall": 151,
         "player": "Jake Bates",
         "pos": "K",
-        "points": "79.00",
+        "points": "84.00",
         "rank": "K8 → K5",
         "value": 3,
         "kept": false
@@ -811,7 +842,7 @@
         "name": "Davante Adams",
         "pos": "WR",
         "status": "Injury Reserve",
-        "missed": 3,
+        "missed": 4,
         "storylines": [
           "on_ir",
           "still_out"
@@ -821,19 +852,10 @@
         "name": "Jeremiyah Love",
         "pos": "RB",
         "status": "Injury Reserve",
-        "missed": 1,
+        "missed": 2,
         "storylines": [
           "on_ir",
           "still_out"
-        ]
-      },
-      {
-        "name": "Marvin Harrison Jr.",
-        "pos": "WR",
-        "status": "Questionable",
-        "missed": 0,
-        "storylines": [
-          "newly_injured"
         ]
       },
       {
