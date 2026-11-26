@@ -10,17 +10,17 @@
   "runner_ups": [],
   "playoff_appearances": 0,
   "career": {
-    "record": "13-11",
-    "win_pct": 54.2,
+    "record": "14-11",
+    "win_pct": 56.0,
     "playoff_record": "0-0",
-    "ppg": "115.75"
+    "ppg": "115.10"
   },
   "seasons": [
     {
       "year": 2026,
-      "record": "7-3",
-      "pf": "1098.78",
-      "ppg": "109.88",
+      "record": "8-3",
+      "pf": "1198.28",
+      "ppg": "108.93",
       "finish": "In progress"
     },
     {
@@ -97,11 +97,11 @@
     },
     {
       "opponent": "John Matheson",
-      "record": "1-0",
+      "record": "2-0",
       "win_pct": 100.0,
-      "meetings": 1,
+      "meetings": 2,
       "playoff_meetings": 0,
-      "last": "2026 wk 2: 111.42–65.10 W",
+      "last": "2026 wk 11: 99.50–97.42 W",
       "current": true
     },
     {
@@ -204,14 +204,14 @@
   },
   "season": {
     "year": 2026,
-    "through_week": 10,
+    "through_week": 11,
     "division": "League Standings",
-    "record": "7-3",
+    "record": "8-3",
     "rank": 1,
-    "power_rank": 2,
-    "power_change": 0,
-    "playoff_pct": 97.5,
-    "pf": "1098.78",
+    "power_rank": 1,
+    "power_change": 1,
+    "playoff_pct": 100.0,
+    "pf": "1198.28",
     "weeks": [
       {
         "week": 1,
@@ -312,14 +312,24 @@
         "projected": "112.64",
         "bench": "38.90",
         "bar": 38
+      },
+      {
+        "week": 11,
+        "result": "W",
+        "score": "99.50",
+        "opp": "John Matheson",
+        "opp_score": "97.42",
+        "projected": "80.24",
+        "bench": "18.64",
+        "bar": 50
       }
     ],
     "luck": {
-      "all_play_record": "42-48",
-      "expected_wins": 4.67,
-      "luck": 2.33,
-      "points_against_vs_league_avg": -135.15,
-      "wins_below_median": 3,
+      "all_play_record": "46-53",
+      "expected_wins": 5.11,
+      "luck": 2.89,
+      "points_against_vs_league_avg": -151.24,
+      "wins_below_median": 4,
       "losses_above_median": 0
     },
     "moves": [
@@ -330,8 +340,8 @@
           {
             "name": "Harrison Butker",
             "pos": "K",
-            "since": "30.00",
-            "started": "30.00"
+            "since": "42.00",
+            "started": "42.00"
           }
         ],
         "dropped": [
@@ -342,7 +352,7 @@
             "now_on": "Free agent"
           }
         ],
-        "net": "30.00"
+        "net": "42.00"
       },
       {
         "week": 5,
@@ -351,19 +361,19 @@
           {
             "name": "Jets D/ST",
             "pos": "D/ST",
-            "since": "24.00",
-            "started": "24.00"
+            "since": "32.00",
+            "started": "32.00"
           }
         ],
         "dropped": [
           {
             "name": "Panthers D/ST",
             "pos": "D/ST",
-            "since": "21.00",
+            "since": "25.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "3.00"
+        "net": "7.00"
       },
       {
         "week": 4,
@@ -386,7 +396,7 @@
           {
             "name": "Panthers D/ST",
             "pos": "D/ST",
-            "since": "23.00",
+            "since": "27.00",
             "started": "2.00"
           }
         ],
@@ -394,11 +404,11 @@
           {
             "name": "Ravens D/ST",
             "pos": "D/ST",
-            "since": "24.00",
+            "since": "33.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "-1.00"
+        "net": "-6.00"
       },
       {
         "week": 3,
@@ -429,9 +439,9 @@
         "overall": 7,
         "player": "Jonathan Taylor",
         "pos": "RB",
-        "points": "165.90",
-        "rank": "RB4 → RB8",
-        "value": -4,
+        "points": "172.60",
+        "rank": "RB4 → RB11",
+        "value": -7,
         "kept": true
       },
       {
@@ -440,8 +450,8 @@
         "player": "Drake London",
         "pos": "WR",
         "points": "138.50",
-        "rank": "WR7 → WR12",
-        "value": -5,
+        "rank": "WR7 → WR16",
+        "value": -9,
         "kept": true
       },
       {
@@ -449,7 +459,7 @@
         "overall": 27,
         "player": "Chris Olave",
         "pos": "WR",
-        "points": "147.40",
+        "points": "166.60",
         "rank": "WR11 → WR10",
         "value": 1,
         "kept": true
@@ -459,9 +469,9 @@
         "overall": 34,
         "player": "Breece Hall",
         "pos": "RB",
-        "points": "69.00",
-        "rank": "RB17 → RB27",
-        "value": -10,
+        "points": "88.00",
+        "rank": "RB17 → RB25",
+        "value": -8,
         "kept": true
       },
       {
@@ -469,9 +479,9 @@
         "overall": 47,
         "player": "Travis Etienne Jr.",
         "pos": "RB",
-        "points": "37.30",
-        "rank": "RB21 → RB41",
-        "value": -20,
+        "points": "44.90",
+        "rank": "RB21 → RB39",
+        "value": -18,
         "kept": true
       },
       {
@@ -479,7 +489,7 @@
         "overall": 54,
         "player": "Sam LaPorta",
         "pos": "TE",
-        "points": "95.70",
+        "points": "104.90",
         "rank": "TE5 → TE7",
         "value": -2,
         "kept": true
@@ -499,9 +509,9 @@
         "overall": 74,
         "player": "DK Metcalf",
         "pos": "WR",
-        "points": "93.30",
-        "rank": "WR30 → WR24",
-        "value": 6,
+        "points": "94.50",
+        "rank": "WR30 → WR29",
+        "value": 1,
         "kept": true
       },
       {
@@ -519,9 +529,9 @@
         "overall": 94,
         "player": "Travis Kelce",
         "pos": "TE",
-        "points": "104.30",
-        "rank": "TE11 → TE6",
-        "value": 5,
+        "points": "129.70",
+        "rank": "TE11 → TE5",
+        "value": 6,
         "kept": true
       },
       {
@@ -529,7 +539,7 @@
         "overall": 107,
         "player": "Caleb Williams",
         "pos": "QB",
-        "points": "110.34",
+        "points": "124.68",
         "rank": "QB15 → QB13",
         "value": 2,
         "kept": true
@@ -539,7 +549,7 @@
         "overall": 114,
         "player": "Mark Andrews",
         "pos": "TE",
-        "points": "74.90",
+        "points": "78.30",
         "rank": "TE13 → TE15",
         "value": -2,
         "kept": true
@@ -549,9 +559,9 @@
         "overall": 127,
         "player": "Ravens D/ST",
         "pos": "D/ST",
-        "points": "37.00",
-        "rank": "D/ST6 → D/ST10",
-        "value": -4,
+        "points": "46.00",
+        "rank": "D/ST6 → D/ST9",
+        "value": -3,
         "kept": false
       },
       {
@@ -579,12 +589,22 @@
         "overall": 154,
         "player": "Chris Godwin Jr.",
         "pos": "WR",
-        "points": "57.90",
+        "points": "62.20",
         "rank": "WR54 → WR42",
         "value": 12,
         "kept": true
       }
     ],
-    "injuries": []
+    "injuries": [
+      {
+        "name": "J.K. Dobbins",
+        "pos": "RB",
+        "status": "Suspension",
+        "missed": 0,
+        "storylines": [
+          "newly_injured"
+        ]
+      }
+    ]
   }
 }
