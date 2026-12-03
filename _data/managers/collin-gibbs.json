@@ -10,17 +10,17 @@
   "runner_ups": [],
   "playoff_appearances": 1,
   "career": {
-    "record": "14-11",
-    "win_pct": 56.0,
+    "record": "15-11",
+    "win_pct": 57.7,
     "playoff_record": "0-1",
-    "ppg": "109.02"
+    "ppg": "109.36"
   },
   "seasons": [
     {
       "year": 2026,
-      "record": "6-5",
-      "pf": "1156.80",
-      "ppg": "105.16",
+      "record": "7-5",
+      "pf": "1274.66",
+      "ppg": "106.22",
       "finish": "In progress"
     },
     {
@@ -97,11 +97,11 @@
     },
     {
       "opponent": "John Matheson",
-      "record": "1-0",
+      "record": "2-0",
       "win_pct": 100.0,
-      "meetings": 1,
+      "meetings": 2,
       "playoff_meetings": 0,
-      "last": "2026 wk 3: 93.30–85.14 W",
+      "last": "2026 wk 12: 117.86–90.80 W",
       "current": true
     },
     {
@@ -204,14 +204,14 @@
   },
   "season": {
     "year": 2026,
-    "through_week": 11,
+    "through_week": 12,
     "division": "League Standings",
-    "record": "6-5",
-    "rank": 6,
-    "power_rank": 5,
-    "power_change": -1,
-    "playoff_pct": 66.0,
-    "pf": "1156.80",
+    "record": "7-5",
+    "rank": 4,
+    "power_rank": 3,
+    "power_change": 2,
+    "playoff_pct": 87.2,
+    "pf": "1274.66",
     "weeks": [
       {
         "week": 1,
@@ -322,13 +322,23 @@
         "projected": "110.76",
         "bench": "0.60",
         "bar": 38
+      },
+      {
+        "week": 12,
+        "result": "W",
+        "score": "117.86",
+        "opp": "John Matheson",
+        "opp_score": "90.80",
+        "projected": "114.27",
+        "bench": "5.90",
+        "bar": 59
       }
     ],
     "luck": {
-      "all_play_record": "35-64",
-      "expected_wins": 3.89,
-      "luck": 2.11,
-      "points_against_vs_league_avg": -38.72,
+      "all_play_record": "40-68",
+      "expected_wins": 4.44,
+      "luck": 2.56,
+      "points_against_vs_league_avg": -69.1,
       "wins_below_median": 3,
       "losses_above_median": 1
     },
@@ -340,7 +350,7 @@
           {
             "name": "Antonio Williams",
             "pos": "WR",
-            "since": "0.00",
+            "since": "7.20",
             "started": "0.00"
           }
         ],
@@ -348,11 +358,11 @@
           {
             "name": "Kenny Gainwell",
             "pos": "RB",
-            "since": "0.00",
+            "since": "6.30",
             "now_on": "Free agent"
           }
         ],
-        "net": "0.00"
+        "net": "0.90"
       },
       {
         "week": 11,
@@ -361,8 +371,8 @@
           {
             "name": "Bengals D/ST",
             "pos": "D/ST",
-            "since": "0.00",
-            "started": "0.00"
+            "since": "7.00",
+            "started": "7.00"
           }
         ],
         "dropped": [
@@ -373,7 +383,7 @@
             "now_on": "Free agent"
           }
         ],
-        "net": "0.00"
+        "net": "7.00"
       },
       {
         "week": 11,
@@ -382,7 +392,7 @@
           {
             "name": "Kenny Gainwell",
             "pos": "RB",
-            "since": "9.90",
+            "since": "16.20",
             "started": "9.90"
           }
         ],
@@ -390,11 +400,11 @@
           {
             "name": "DeMario Douglas",
             "pos": "WR",
-            "since": "0.00",
+            "since": "4.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "9.90"
+        "net": "12.20"
       },
       {
         "week": 11,
@@ -411,11 +421,11 @@
           {
             "name": "Dominic Zvada",
             "pos": "K",
-            "since": "15.00",
-            "now_on": "Free agent"
+            "since": "25.00",
+            "now_on": "Don't call me Louis!"
           }
         ],
-        "net": "-12.00"
+        "net": "-22.00"
       },
       {
         "week": 11,
@@ -424,7 +434,7 @@
           {
             "name": "Kyle Monangai",
             "pos": "RB",
-            "since": "1.80",
+            "since": "17.70",
             "started": "1.80"
           }
         ],
@@ -432,11 +442,11 @@
           {
             "name": "Tank Dell",
             "pos": "WR",
-            "since": "5.70",
+            "since": "16.10",
             "now_on": "Sleeper Cells"
           }
         ],
-        "net": "-3.90"
+        "net": "1.60"
       },
       {
         "week": 11,
@@ -445,19 +455,19 @@
           {
             "name": "Bo Nix",
             "pos": "QB",
-            "since": "11.50",
-            "started": "11.50"
+            "since": "12.96",
+            "started": "12.96"
           }
         ],
         "dropped": [
           {
             "name": "Tyler Shough",
             "pos": "QB",
-            "since": "14.28",
+            "since": "27.50",
             "now_on": "Free agent"
           }
         ],
-        "net": "-2.78"
+        "net": "-14.54"
       },
       {
         "week": 10,
@@ -466,7 +476,7 @@
           {
             "name": "Tank Dell",
             "pos": "WR",
-            "since": "10.80",
+            "since": "21.20",
             "started": "0.00"
           }
         ],
@@ -478,7 +488,7 @@
             "now_on": "Free agent"
           }
         ],
-        "net": "10.80"
+        "net": "21.20"
       },
       {
         "week": 10,
@@ -487,7 +497,7 @@
           {
             "name": "DeMario Douglas",
             "pos": "WR",
-            "since": "1.40",
+            "since": "5.40",
             "started": "1.40"
           }
         ],
@@ -495,11 +505,11 @@
           {
             "name": "Texans D/ST",
             "pos": "D/ST",
-            "since": "20.00",
+            "since": "21.00",
             "now_on": "Marino"
           }
         ],
-        "net": "-18.60"
+        "net": "-15.60"
       },
       {
         "week": 9,
@@ -508,7 +518,7 @@
           {
             "name": "Dominic Zvada",
             "pos": "K",
-            "since": "34.00",
+            "since": "44.00",
             "started": "19.00"
           }
         ],
@@ -520,7 +530,7 @@
             "now_on": "Free agent"
           }
         ],
-        "net": "34.00"
+        "net": "44.00"
       },
       {
         "week": 8,
@@ -529,7 +539,7 @@
           {
             "name": "Caleb Douglas",
             "pos": "WR",
-            "since": "36.40",
+            "since": "44.30",
             "started": "10.10"
           }
         ],
@@ -541,7 +551,7 @@
             "now_on": "Free agent"
           }
         ],
-        "net": "36.40"
+        "net": "44.30"
       },
       {
         "week": 7,
@@ -550,7 +560,7 @@
           {
             "name": "Texans D/ST",
             "pos": "D/ST",
-            "since": "32.00",
+            "since": "33.00",
             "started": "0.00"
           }
         ],
@@ -558,11 +568,11 @@
           {
             "name": "Jaguars D/ST",
             "pos": "D/ST",
-            "since": "41.00",
+            "since": "43.00",
             "now_on": "CmartDaDart"
           }
         ],
-        "net": "-9.00"
+        "net": "-10.00"
       },
       {
         "week": 6,
@@ -579,11 +589,11 @@
           {
             "name": "Cairo Santos",
             "pos": "K",
-            "since": "50.00",
+            "since": "58.00",
             "now_on": "Free agent"
           }
         ],
-        "net": "-37.00"
+        "net": "-45.00"
       },
       {
         "week": 5,
@@ -592,7 +602,7 @@
           {
             "name": "Jaguars D/ST",
             "pos": "D/ST",
-            "since": "43.00",
+            "since": "45.00",
             "started": "4.00"
           }
         ],
@@ -607,7 +617,7 @@
           {
             "name": "Kalif Raymond",
             "pos": "WR",
-            "since": "24.10",
+            "since": "29.10",
             "now_on": "Free agent"
           }
         ],
@@ -620,7 +630,7 @@
           {
             "name": "Kalif Raymond",
             "pos": "WR",
-            "since": "26.70",
+            "since": "31.70",
             "started": "2.60"
           }
         ],
@@ -634,19 +644,19 @@
           {
             "name": "Zach Charbonnet",
             "pos": "RB",
-            "since": "24.90",
-            "started": "24.90"
+            "since": "34.90",
+            "started": "34.90"
           }
         ],
         "dropped": [
           {
             "name": "Kalif Raymond",
             "pos": "WR",
-            "since": "26.70",
+            "since": "31.70",
             "now_on": "Free agent"
           }
         ],
-        "net": "-1.80"
+        "net": "3.20"
       },
       {
         "week": 4,
@@ -655,19 +665,19 @@
           {
             "name": "Rome Odunze",
             "pos": "WR",
-            "since": "75.40",
-            "started": "8.50"
+            "since": "102.10",
+            "started": "35.20"
           }
         ],
         "dropped": [
           {
             "name": "KC Concepcion",
             "pos": "WR",
-            "since": "81.20",
+            "since": "92.50",
             "now_on": "George Droyd"
           }
         ],
-        "net": "-5.80"
+        "net": "9.60"
       },
       {
         "week": 4,
@@ -697,7 +707,7 @@
           {
             "name": "Kalif Raymond",
             "pos": "WR",
-            "since": "26.70",
+            "since": "31.70",
             "started": "2.60"
           }
         ],
@@ -746,7 +756,7 @@
           {
             "name": "KC Concepcion",
             "pos": "WR",
-            "since": "92.30",
+            "since": "103.60",
             "started": "0.00"
           }
         ],
@@ -754,11 +764,11 @@
           {
             "name": "Makai Lemon",
             "pos": "WR",
-            "since": "72.50",
+            "since": "88.60",
             "now_on": "Free agent"
           }
         ],
-        "net": "19.80"
+        "net": "15.00"
       },
       {
         "week": 2,
@@ -767,7 +777,7 @@
           {
             "name": "Cairo Santos",
             "pos": "K",
-            "since": "75.00",
+            "since": "83.00",
             "started": "25.00"
           }
         ],
@@ -782,8 +792,8 @@
           {
             "name": "Will Reichard",
             "pos": "K",
-            "since": "97.00",
-            "now_on": "john's Scary Team"
+            "since": "101.00",
+            "now_on": "Free agent"
           }
         ],
         "net": null
@@ -806,7 +816,7 @@
         "overall": 12,
         "player": "Justin Jefferson",
         "pos": "WR",
-        "points": "125.30",
+        "points": "140.70",
         "rank": "WR6 → WR20",
         "value": -14,
         "kept": true
@@ -816,7 +826,7 @@
         "overall": 29,
         "player": "Trey McBride",
         "pos": "TE",
-        "points": "186.30",
+        "points": "205.00",
         "rank": "TE2 → TE1",
         "value": 1,
         "kept": true
@@ -826,7 +836,7 @@
         "overall": 32,
         "player": "Kyren Williams",
         "pos": "RB",
-        "points": "164.30",
+        "points": "180.80",
         "rank": "RB16 → RB13",
         "value": 3,
         "kept": true
@@ -836,9 +846,9 @@
         "overall": 49,
         "player": "Jaylen Waddle",
         "pos": "WR",
-        "points": "91.10",
-        "rank": "WR20 → WR32",
-        "value": -12,
+        "points": "101.40",
+        "rank": "WR20 → WR35",
+        "value": -15,
         "kept": true
       },
       {
@@ -847,8 +857,8 @@
         "player": "Drake Maye",
         "pos": "QB",
         "points": "182.20",
-        "rank": "QB4 → QB8",
-        "value": -4,
+        "rank": "QB4 → QB9",
+        "value": -5,
         "kept": true
       },
       {
@@ -857,8 +867,8 @@
         "player": "TreVeyon Henderson",
         "pos": "RB",
         "points": "33.80",
-        "rank": "RB27 → RB43",
-        "value": -16,
+        "rank": "RB27 → RB44",
+        "value": -17,
         "kept": false
       },
       {
@@ -866,9 +876,9 @@
         "overall": 72,
         "player": "Carnell Tate",
         "pos": "WR",
-        "points": "91.10",
-        "rank": "WR28 → WR33",
-        "value": -5,
+        "points": "113.20",
+        "rank": "WR28 → WR26",
+        "value": 2,
         "kept": true
       },
       {
@@ -876,9 +886,9 @@
         "overall": 89,
         "player": "Seahawks D/ST",
         "pos": "D/ST",
-        "points": "89.00",
-        "rank": "D/ST3 → D/ST1",
-        "value": 2,
+        "points": "92.00",
+        "rank": "D/ST3 → D/ST2",
+        "value": 1,
         "kept": true
       },
       {
@@ -886,9 +896,9 @@
         "overall": 92,
         "player": "Makai Lemon",
         "pos": "WR",
-        "points": "75.00",
-        "rank": "WR39 → WR39",
-        "value": 0,
+        "points": "91.10",
+        "rank": "WR39 → WR37",
+        "value": 2,
         "kept": false
       },
       {
@@ -897,8 +907,8 @@
         "player": "J.K. Dobbins",
         "pos": "RB",
         "points": "62.50",
-        "rank": "RB34 → RB31",
-        "value": 3,
+        "rank": "RB34 → RB36",
+        "value": -2,
         "kept": false
       },
       {
@@ -907,8 +917,8 @@
         "player": "Michael Wilson",
         "pos": "WR",
         "points": "120.68",
-        "rank": "WR44 → WR21",
-        "value": 23,
+        "rank": "WR44 → WR24",
+        "value": 20,
         "kept": false
       },
       {
@@ -927,8 +937,8 @@
         "player": "RJ Harvey",
         "pos": "RB",
         "points": "67.40",
-        "rank": "RB39 → RB30",
-        "value": 9,
+        "rank": "RB39 → RB34",
+        "value": 5,
         "kept": true
       },
       {
@@ -936,9 +946,9 @@
         "overall": 149,
         "player": "Will Reichard",
         "pos": "K",
-        "points": "104.00",
-        "rank": "K7 → K3",
-        "value": 4,
+        "points": "108.00",
+        "rank": "K7 → K4",
+        "value": 3,
         "kept": false
       },
       {
@@ -946,9 +956,9 @@
         "overall": 152,
         "player": "Tyler Shough",
         "pos": "QB",
-        "points": "169.90",
-        "rank": "QB19 → QB9",
-        "value": 10,
+        "points": "183.12",
+        "rank": "QB19 → QB8",
+        "value": 11,
         "kept": false
       }
     ],
@@ -957,7 +967,7 @@
         "name": "RJ Harvey",
         "pos": "RB",
         "status": "Injury Reserve",
-        "missed": 3,
+        "missed": 4,
         "storylines": [
           "on_ir",
           "still_out"
@@ -967,17 +977,37 @@
         "name": "Denzel Boston",
         "pos": "WR",
         "status": "Questionable",
-        "missed": 0,
+        "missed": 1,
         "storylines": [
-          "newly_injured"
+          "returning"
         ]
       },
       {
         "name": "Drake Maye",
         "pos": "QB",
         "status": "Out",
+        "missed": 1,
+        "storylines": [
+          "still_out"
+        ]
+      },
+      {
+        "name": "Antonio Williams",
+        "pos": "WR",
+        "status": "Out",
         "missed": 0,
-        "storylines": []
+        "storylines": [
+          "newly_injured"
+        ]
+      },
+      {
+        "name": "Carnell Tate",
+        "pos": "WR",
+        "status": "Questionable",
+        "missed": 0,
+        "storylines": [
+          "newly_injured"
+        ]
       }
     ]
   }

@@ -1,28 +1,14 @@
 {
   "managers": [
     {
-      "name": "Camilo Gelvez",
-      "slug": "camilo-gelvez",
-      "current": true,
-      "team": "GilberTeam",
-      "years": "2025–now",
-      "seasons": 2,
-      "record": "15-10",
-      "win_pct": 60.0,
-      "titles": 1,
-      "title_years": [
-        2025
-      ]
-    },
-    {
       "name": "Collin Gibbs",
       "slug": "collin-gibbs",
       "current": true,
       "team": "Mayeday",
       "years": "2025–now",
       "seasons": 2,
-      "record": "14-11",
-      "win_pct": 56.0,
+      "record": "15-11",
+      "win_pct": 57.7,
       "titles": 0,
       "title_years": []
     },
@@ -33,10 +19,24 @@
       "team": "Tiger's Wood",
       "years": "2025–now",
       "seasons": 2,
-      "record": "14-11",
-      "win_pct": 56.0,
+      "record": "15-11",
+      "win_pct": 57.7,
       "titles": 0,
       "title_years": []
+    },
+    {
+      "name": "Camilo Gelvez",
+      "slug": "camilo-gelvez",
+      "current": true,
+      "team": "GilberTeam",
+      "years": "2025–now",
+      "seasons": 2,
+      "record": "15-11",
+      "win_pct": 57.7,
+      "titles": 1,
+      "title_years": [
+        2025
+      ]
     },
     {
       "name": "Kyle Allen",
@@ -45,8 +45,8 @@
       "team": "George Droyd",
       "years": "2025–now",
       "seasons": 2,
-      "record": "14-11",
-      "win_pct": 56.0,
+      "record": "14-12",
+      "win_pct": 53.8,
       "titles": 0,
       "title_years": []
     },
@@ -57,8 +57,8 @@
       "team": "john's Scary Team",
       "years": "2026–now",
       "seasons": 1,
-      "record": "6-5",
-      "win_pct": 54.5,
+      "record": "6-6",
+      "win_pct": 50.0,
       "titles": 0,
       "title_years": []
     },
@@ -69,8 +69,8 @@
       "team": "Njigbas in Paris",
       "years": "2026–now",
       "seasons": 1,
-      "record": "6-5",
-      "win_pct": 54.5,
+      "record": "6-6",
+      "win_pct": 50.0,
       "titles": 0,
       "title_years": []
     },
@@ -81,8 +81,8 @@
       "team": "Sleeper Cells",
       "years": "2025–now",
       "seasons": 2,
-      "record": "12-13",
-      "win_pct": 48.0,
+      "record": "12-14",
+      "win_pct": 46.2,
       "titles": 0,
       "title_years": []
     },
@@ -93,8 +93,8 @@
       "team": "Don't call me Louis!",
       "years": "2025–now",
       "seasons": 2,
-      "record": "10-15",
-      "win_pct": 40.0,
+      "record": "11-15",
+      "win_pct": 42.3,
       "titles": 0,
       "title_years": []
     },
@@ -105,8 +105,8 @@
       "team": "CmartDaDart",
       "years": "2025–now",
       "seasons": 2,
-      "record": "10-15",
-      "win_pct": 40.0,
+      "record": "11-15",
+      "win_pct": 42.3,
       "titles": 0,
       "title_years": []
     },
@@ -117,8 +117,8 @@
       "team": "Marino",
       "years": "2025–now",
       "seasons": 2,
-      "record": "10-15",
-      "win_pct": 40.0,
+      "record": "11-15",
+      "win_pct": 42.3,
       "titles": 0,
       "title_years": []
     },
